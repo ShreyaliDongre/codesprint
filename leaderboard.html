@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE NETWORK TRACE // LEADERBOARD</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Share+Tech+Mono&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="leaderboard.css">
+</head>
+
+<body>
+    <canvas id="matrix-bg"></canvas>
+    <div class="overlay"></div>
+    <div class="scanline"></div>
+
+    <div class="lb-container">
+        <!-- HEADER -->
+        <header class="lb-header">
+            <div class="header-left">
+                <h1 class="glitch" data-text="NETWORK TRACE">NETWORK TRACE</h1>
+                <div class="phase-indicator">
+                    <span class="label">CURRENT PHASE:</span>
+                    <span id="phase-display" class="value blinking">PHASE 2 - SURVEILLANCE</span>
+                </div>
+            </div>
+            <div class="header-right">
+                <div class="timer-box" id="global-timer">00:00:00</div>
+            </div>
+        </header>
+
+        <!-- MAIN TABLE AREA -->
+        <div class="lb-content">
+            <!-- Table Header -->
+            <div class="table-row header-row">
+                <div class="col rank">RANK</div>
+                <div class="col team">OPERATIVE TEAM</div>
+                <div class="col status">STATUS</div>
+                <div class="col risk">RISK / THREAT</div>
+                <div class="col score">NET SCORE</div>
+            </div>
+
+            <!-- Team Rows Container -->
+            <div id="team-list" class="team-list">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+
+        <!-- FOOTER / TICKER -->
+        <div class="ticker-wrap">
+            <div class="ticker">
+                <div class="ticker__item">>> SYSTEM MONITORING ACTIVE</div>
+                <div class="ticker__item">>> ENCRYPTION LAYERS: STABLE</div>
+                <div class="ticker__item">>> UNAUTHORIZED ACCESS DETECTED IN SECTOR 7</div>
+                <div class="ticker__item">>> TRACE COMPLETE.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ADMIN CONTROLS (Hidden in production, visible for demo) -->
+    <div class="admin-panel">
+        <h3>SIMULATION CONTROLS</h3>
+        <button onclick="setPhase(2)">PHASE 2 (OPAQUE)</button>
+        <button onclick="setPhase(3)">PHASE 3 (FOG)</button>
+        <button onclick="setPhase(4)">PHASE 4 (REVEAL)</button>
+        <button onclick="setPhase(5)">FINAL (FULL)</button>
+        <br><br>
+        <button onclick="randomizeData()">UPDATE DATA</button>
+    </div>
+
+    <script src="leaderboard.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,153 @@
+# Bank Heist Game Design Document
+
+## PHASE 1 – TEAM INTRODUCTION & BRIEFING
+
+**PHASE NAME:**  
+Operation: Silent Vector – Initiation
+
+**NARRATIVE CONTEXT:**  
+You are an elite, phantom crew assembled by the enigmatic "Architect" to target the fictional *Veridia Global Reserve*, a fortress of digital and physical wealth. You plan to extract a specific, prototype ledger—not cash. The team meets in a secure, remote safehouse. The air is thick with tension. You have 20 minutes before the secure channel travels through the dark web to deliver your specific assignments and the facility's partial schematics.
+
+**OBJECTIVE:**  
+Analyze the mission dossier to assign specialized roles (Hacker, Engineer, Strategist, Infiltrator) based on dossier constraints, decrypt the initial secure transmission from The Architect to retrieve the target's location, and assemble the fragmented entry-point schematics.
+
+**CHALLENGE TYPES:**  
+- **Logic Grid Puzzle:** Role assignment based on conflicting constraints (e.g., "The Hacker cannot be in the same comms channel as the Infiltrator initially").
+- **Cryptography:** Decrypting the mission coordinates and access codes.
+- **Pattern Recognition/Spatial Reasoning:** Reassembling a scrambled digital blueprint of the bank's layout.
+
+**SAMPLE CHALLENGES:**
+1.  **The Roster Logic:** You are given 5 profiles with specific skill sets and flaws. You must assign 4 distinct roles (Lead, Tech, support, Recon).
+    *   *Constraint Example:* "Agent 'Viper' refuses to work if Agent 'Echo' is the Lead." & "The Tech specialist must have an IQ over 140 but cannot be 'Viper'."
+    *   *Task:* Submit the correct team configuration.
+2.  **The Architect’s Handshake:** A terminal displays a sequence of rolling hex codes and a reference key.
+    *   *Task:* Identify the shifting cipher (e.g., +3 shift on vowels, -1 on consonants) to reveal the IP address of the bank's security server.
+3.  **Schematic Reconstruction:** Teams receive 12 transparent acetate sheets (or digital layers) with partial lines.
+    *   *Task:* Overlay them in the correct order and rotation to reveal a valid 3D map of the lobby ventilation system without structural contradictions.
+
+**MECHANICS & RULES:**
+-   **Time Limit:** 20 Minutes (Hard Stop).
+-   **Information Access:** Dossiers are physical/digital text. No internet allowed.
+-   **Team Interaction:** Open table discussion.
+-   **Penalty:** Every wrong code entry reduces the "Stealth Meter" for the next phase, starting the team with higher "Heat."
+
+**FAILURE & CONSEQUENCES:**
+-   **Partial Failure:** If the role logic is flawed, the team suffers a permanent "Communication Lag" (1-minute penalty on future tasks).
+-   **Critical Failure:** Failure to decrypt the coordinates forces the team to buy intel, costing 20% of the potential final score immediately.
+
+**SUCCESS CRITERIA:**
+-   Correct Role Assignment submitted.
+-   Target Coordinates decrypted and verified.
+-   Blueprint assembled showing the correct Entry Point A.
+
+**TRANSITION TO NEXT PHASE:**
+With the roles assigned and the blueprint secured, the Architect’s secure line cuts to static, then displays a live feed of the bank’s perimeter. The team must now move from the safehouse to the on-site van.
+
+---
+
+## PHASE 2 – SURVEILLANCE & STRATEGY (CODING)
+
+**PHASE NAME:**
+Operation: Silent Vector – Vector Analysis
+
+**NARRATIVE CONTEXT:**
+The team has established a secure uplink to the Bank’s mainframe. You are now looking at the **Digital Architecture** of the vault. The system is protected by multiple "Encryption Daemons" (Coding Problems), each guarding a specific security layer. You do not have the time or processing power to break them all. You must analyze the daemons' signatures (problem types) and compile a custom "Attack Payload" (problem set) that your team can execute before the trace completes.
+
+**OBJECTIVE:**
+Analyze the available "Encryption Daemons" (Problem Summaries) and lock in your **Attack Vector**. You must select exactly **4 Daemons** to target in Phase 3.
+You must also assign a **Priority Protocol** to one daemon (Double Points / Double Risk).
+
+**CHALLENGE STRUCTURE:**
+Teams are presented with a **Dashboard of 8 Potential Targets**.
+*   **Target Example 1 (The Firewall):**
+    *   *Signature:* "Pattern Matching & String Manipulation."
+    *   *Complexity:* Low (Approx. 10 mins).
+    *   *Reward:* 100 Credits.
+    *   *Trace Penalty:* 5% Heat per fail.
+*   **Target Example 2 (The Vault Lock):**
+    *   *Signature:* "Graph Traversal & Shortest Path."
+    *   *Complexity:* High (Approx. 40 mins).
+    *   *Reward:* 500 Credits.
+    *   *Trace Penalty:* 20% Heat per fail.
+*   **Target Example 3 (Transaction Ledger):**
+    *   *Signature:* "Dynamic Programming & Optimization."
+    *   *Complexity:* Medium (Approx. 25 mins).
+    *   *Reward:* 300 Credits.
+*   *(Note: Actual problem text is hidden. Only metadata is visible.)*
+
+**CORE MECHANICS:**
+1.  **The Payload Capacity:** You can only slot **4 Problems** into your active queue.
+2.  **Risk/Reward Modifiers:**
+    *   **Overclock (Modifier):** Select one problem to be worth **2x Points**, but failing it triggers **Max Heat** (Significant time penalty in Phase 3).
+    *   **Sandbox (Modifier):** Select one problem to have **0 Penalty** for wrong submissions, but worth **50% Points**.
+3.  **Role Assignment:**
+    *   *Lead Breaker:* Has write access to the main editor.
+    *   *Analyst:* Can view test cases and compile errors (Phase 3 feature, decided here).
+
+**TIME & PRESSURE:**
+-   **Planning Window:** 12 Minutes (Hard Stop).
+-   **Lock-In:** Plan must be digitally signed (Button Click) by all 3 members.
+-   **Consequence:** If time expires without lock-in, the system auto-selects the 4 *Hardest* problems with *No Modifiers*.
+
+**FAILURE & CONSEQUENCES:**
+-   **Poor Selection:** Choosing 4 "High Complexity" problems might make it mathematically impossible to finish in Phase 3.
+-   **Misread Signature:** Analyzing the signature wrong (e.g., mistaking a DP problem for a Greedy one) leads to a bad loadout.
+
+**SUCCESS CRITERIA:**
+-   A full "Attack Payload" of 4 problems is locked in.
+-   Modifiers are applied (1 Overclock, 1 Sandbox optionally).
+-   Team consensus reached.
+
+**TRANSITION TO NEXT PHASE:**
+The dashboard confirms: **"PAYLOAD COMPILED. INJECTING VIRUS..."**
+The screen transitions to the IDE environment. Evaluating the selected problems begins immediately (Phase 3).
+
+---
+
+## PHASE 4 – THE EXFILTRATION (HYBRID)
+
+**PHASE NAME:**
+Operation: Silent Vector – Manual Override
+
+**NARRATIVE CONTEXT:**
+The virus worked. The vault is open. But the Bank’s AI has triggered a "Level 5 Lockdown." It has severed all digital egress routes to trap you inside. To open the physical extraction door, you must bypass the **"Humanity Test"**—a specialized analog security layer designed to defeat automated scripts.
+
+**OBJECTIVE:**
+Use the **Numerical Outputs** from your Phase 3 Code Solutions to solve a visual **Logic Puzzle** and generate the final "Override Key."
+
+**THE HYBRID MECHANIC:**
+*   **Step 1: The Code (Digital):**
+    *   Example: Your code solves the "Shortest Path" problem.
+    *   Output: `24`.
+*   **Step 2: The Bridge:**
+    *   `24` is not the password. It is a **Coordinate** or **Index**.
+*   **Step 3: The Puzzle (Logic):**
+    *   The screen displays a chaos grid of symbols.
+    *   Using `24`, you locate the starting symbol.
+    *   You must visually trace the pattern from that point to find the final 4-character Exit Code.
+
+**SAMPLE CHALLENGE:**
+1.  **Input:** Team has solved 3 coding problems. their outputs are `[12, 5, 108]`.
+2.  **The Interface:** A "Cipher Wheel" is shown on screen.
+3.  **The Logic:**
+    *   Rotate the Outer Ring by `12` clicks.
+    *   Rotate the Inner Ring by `5` clicks.
+    *   The number `108` points to the specific sector to read.
+4.  **The Output:** Reading the aligned rings at that sector reveals the word "A-E-G-I-S".
+5.  **Submission:** Typing "AEGIS" unlocks the door.
+
+**WHY IT IS HYBRID:**
+*   If the Code is wrong -> The starting numbers are wrong -> The puzzle is unsolvable.
+*   If the Logic is wrong -> The password is wrong -> Alarm triggers.
+*   Requires the **Coder** (to verify outputs) and the **Analyst** (to solve the puzzle) to work synchronously.
+
+**FAILURE & CONSEQUENCES:**
+*   **Wrong Code Entry:** Increases "Heat" by 25%.
+*   **Critical Heat (100%):** The "Sentinels" catch you. Mission Failed (Partial Score only).
+
+**SUCCESS CRITERIA:**
+*   Correct Override Key entered before the "Connection Stability" timer reaches 0%.
+
+**TRANSITION:**
+Success Screen: "OVERRIDE ACCEPTED. DOOR UNLOCKED. DISAPPEARING INTO THE NIGHT..."
+(Game End / Leaderboard).

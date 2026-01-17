@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OPERATION: SILENT VECTOR // PHASE 3</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Share+Tech+Mono&family=Fira+Code:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="phase3.css">
+</head>
+
+<body>
+    <div class="scanline"></div>
+    <div class="overlay"></div>
+
+    <div class="ide-container">
+        <!-- HEADER -->
+        <header class="ide-header">
+            <div class="logo-area">
+                <span class="phase-label">PHASE 3: SYSTEM BREACH</span>
+                <span class="team-id">TEAM_ID: [[ NULL_POINTER_EXCEPTION ]]</span>
+            </div>
+            <div class="status-center">
+                <span class="status-item">HEAT: <span class="danger-text" id="heat-level">0%</span></span>
+                <span class="status-item">BREACH PROGRESS: <span class="accent-text"
+                        id="progress-text">0/4</span></span>
+            </div>
+            <div class="timer-area">
+                <span>REMAINING:</span>
+                <span id="ide-timer" class="flash-red">01:15:00</span>
+            </div>
+        </header>
+
+        <!-- MAIN WORKSPACE -->
+        <div class="workspace-grid">
+
+            <!-- LEFT: PROBLEM NAV & DESCRIPTION -->
+            <div class="pane left-pane">
+                <div class="problem-tabs" id="problem-tabs">
+                    <!-- JS Injected Tabs -->
+                </div>
+
+                <div class="problem-content" id="problem-view">
+                    <h2 id="prob-title">SELECT_DAEMON</h2>
+                    <div class="meta-row">
+                        <span class="badge" id="prob-diff">DIFF: N/A</span>
+                        <span class="badge" id="prob-pts">PTS: 0</span>
+                        <span class="badge mod-badge hidden" id="prob-mod">MODIFIER</span>
+                    </div>
+                    <div class="desc-text" id="prob-desc">
+                        <p>> INITIATING TRACE...</p>
+                        <p>> PLEASE SELECT AN ACCESS POINT FROM THE TABS ABOVE.</p>
+                    </div>
+
+                    <div class="io-sample">
+                        <h4>// INPUT_SAMPLE</h4>
+                        <pre id="sample-in">N/A</pre>
+                        <h4>// OUTPUT_SAMPLE</h4>
+                        <pre id="sample-out">N/A</pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT: EDITOR & TERMINAL -->
+            <div class="pane right-pane">
+                <div class="editor-bar">
+                    <span class="lang-select">LANGUAGE: PYTHON 3.9</span>
+                    <button class="action-btn" id="run-btn">[ RUN_TESTS ]</button>
+                    <button class="action-btn primary-btn" id="submit-btn">[ EXECUTE_PAYLOAD ]</button>
+                </div>
+
+                <div class="editor-area">
+                    <div class="line-numbers" id="line-numbers">1</div>
+                    <textarea id="code-editor" spellcheck="false" placeholder="# Inject Payload Here..."></textarea>
+                </div>
+
+                <div class="terminal-area">
+                    <div class="term-header">
+                        <span>// TERMINAL_OUTPUT</span>
+                        <span class="clear-term" id="clear-term">[CLEAR]</span>
+                    </div>
+                    <div class="term-log" id="term-log">
+                        <div class="log-line">> IDE READY. AWAITING INPUT.</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- OVERLAYS (Transitions) -->
+    <div id="transition-overlay" class="hidden">
+        <div class="center-msg">
+            <h2 class="blink" style="color:#00ff9d">BREACH SUCCESSFUL</h2>
+            <p>> DATA SHARDS ACQUIRED.</p>
+            <p>> PREPARING EXTRACTION...</p>
+        </div>
+    </div>
+
+    <script src="phase3.js"></script>
+</body>
+
+</html>

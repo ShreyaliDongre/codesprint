@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OPERATION: SILENT VECTOR // BRIEFING</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Share+Tech+Mono&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <canvas id="matrix-bg"></canvas>
+    <div class="overlay"></div>
+    <div class="scanline"></div>
+    <div class="vignette"></div>
+
+    <main class="container">
+        <!-- SECTION 1: ENTRY -->
+        <section id="entry-screen" class="active center-content">
+            <header>
+                <h1 class="hacker-text" data-value="OPERATION: SILENT VECTOR">OPERATION: SILENT VECTOR</h1>
+                <h2 class="classification blinking">CLASSIFICATION: TOP SECRET // LEVEL 5</h2>
+            </header>
+
+            <div class="terminal-text">
+                <p>> ESTABLISHING SECURE CONNECTION...</p>
+                <p>> ENCRYPTION KEY VERIFIED.</p>
+                <p>> WELCOME, OPERATIVES.</p>
+            </div>
+
+            <div class="access-panel">
+                <button id="btn-enter" class="cyber-btn">
+                    <span class="btn-content">_INITIATE_BRIEFING_</span>
+                    <span class="glitch-effect"></span>
+                </button>
+            </div>
+        </section>
+
+        <!-- SECTION 2: BRIEFING CONTENT -->
+        <section id="briefing-content" class="hidden">
+            <header class="sticky-header">
+                <h3>// MISSION_BRIEFING_LOG</h3>
+                <div id="countdown" class="status-indicator">STATUS: <span class="active-text">ACTIVE</span></div>
+            </header>
+
+            <div class="scroll-area">
+                <div class="content-block">
+                    <h4>01 // GAME OVERVIEW</h4>
+                    <p>You have been assembled for a high-stakes digital breach at the Veridia Global Reserve. This is a
+                        **Competitive Coding Simulation**. Your success depends on algorithmic efficiency, optimization,
+                        and bug-free execution under pressure.</p>
+                </div>
+
+                <div class="content-block">
+                    <h4>02 // PHASE STRUCTURE</h4>
+                    <p>The operation is divided into critical phases: **Briefing**, **Vector Analysis (Strategy)**, and
+                        **Code Execution**. Failure to plan your payload in Phase 2 will leave you exposed during the
+                        coding phase.</p>
+                </div>
+
+                <div class="content-block">
+                    <h4>03 // TIME LIMITS</h4>
+                    <p>Time is your most valuable resource. Hard stops are enforced. If your runtime exceeds limits
+                        (TLE), the system locks you out.</p>
+                </div>
+
+                <div class="content-block">
+                    <h4>04 // SCORING & PENALTIES</h4>
+                    <p>Efficiency is key. Brute-forcing solutions will trigger "HEAT" (Penalties). Optimized code
+                        (Time/Space Complexity) yields higher rewards.</p>
+                    <p class="danger-text">>> IRREVERSIBLE ACTION: Wrong submissions carry permanent score reductions.
+                    </p>
+                </div>
+
+                <div class="content-block">
+                    <h4>05 // TEAM PROTOCOLS</h4>
+                    <p>This unit consists of 3 operatives. Decisions are binding for the whole team. There are no
+                        "do-overs". The System's judgment on test cases is final.</p>
+                </div>
+
+                <div class="divider">
+                    <span class="line"></span>
+                    <span class="icon">⚠</span>
+                    <span class="line"></span>
+                </div>
+
+                <div class="commitment-section glass-panel">
+                    <h4>06 // OPERATIVE ACKNOWLEDGEMENT</h4>
+                    <p class="instruction">REQUIRED: CONFIRM PROTOCOLS</p>
+
+                    <form id="commitment-form">
+                        <label class="cyber-checkbox">
+                            <input type="checkbox" id="check-rules">
+                            <span class="box"></span>
+                            <span class="label-text">WE UNDERSTAND THE RULES AND CONSTRAINTS.</span>
+                        </label>
+
+                        <label class="cyber-checkbox">
+                            <input type="checkbox" id="check-appeals">
+                            <span class="box"></span>
+                            <span class="label-text">WE ACKNOWLEDGE THAT NO APPEALS WILL BE HEARD.</span>
+                        </label>
+
+                        <label class="cyber-checkbox">
+                            <input type="checkbox" id="check-final">
+                            <span class="box"></span>
+                            <span class="label-text">WE ACCEPT THE SYSTEM'S AUTHORITY AS FINAL.</span>
+                        </label>
+                    </form>
+                </div>
+
+                <button id="btn-lock" class="cyber-btn disabled" disabled>
+                    <span class="btn-content">_LOCK_BRIEFING_&_PROCEED_</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- SECTION 3: LOCKED -->
+        <section id="locked-screen" class="hidden center-content">
+            <div class="lock-container">
+                <div class="lock-ring"></div>
+                <div class="lock-icon">🔒</div>
+            </div>
+            <h2 class="hacker-text" data-value="BRIEFING LOCKED">BRIEFING LOCKED</h2>
+            <div class="status-log">
+                <p>> ASSETS_CONFIRMED</p>
+                <p>> UPLINK_ESTABLISHED</p>
+                <p>> ENCRYPTION_ROTATING...</p>
+            </div>
+            <br>
+            <p class="standby blinking">AWAITING ARCHITECT SIGNAL...</p>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

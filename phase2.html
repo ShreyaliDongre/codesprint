@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OPERATION: SILENT VECTOR // PHASE 2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Share+Tech+Mono&display=swap"
+        rel="stylesheet">
+    <!-- Reusing core vars from style.css if possible, but for safety using dedicated css -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="phase2.css">
+</head>
+
+<body>
+    <canvas id="matrix-bg"></canvas>
+    <div class="overlay"></div>
+    <div class="scanline"></div>
+
+    <main class="dashboard-container">
+        <!-- HEADER -->
+        <header class="phase-header">
+            <div class="header-left">
+                <h1 class="glitch" data-text="PHASE 2: VECTOR ANALYSIS">PHASE 2: VECTOR ANALYSIS</h1>
+                <p class="subtitle">> OBJECTIVE: COMPILE ATTACK PAYLOAD</p>
+            </div>
+            <div class="header-right">
+                <div class="timer-box">
+                    <span>T-MINUS</span>
+                    <span id="countdown">12:00</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="workspace">
+            <!-- LEFT PANEL: DAEMONS GRID -->
+            <section class="panel-left">
+                <div class="panel-header">
+                    <h3>// AVAILABLE DAEMONS</h3>
+                    <span class="status-badge">ONLINE</span>
+                </div>
+                <div class="daemon-grid" id="daemon-grid">
+                    <!-- Populated by JS -->
+                </div>
+            </section>
+
+            <!-- RIGHT PANEL: STRATEGY BOARD -->
+            <section class="panel-right">
+                <div class="panel-header">
+                    <h3>// ATTACK PAYLOAD [ <span id="slot-count">0</span> / 4 ]</h3>
+                    <button id="clear-btn" class="text-btn">[ CLEAR_ALL ]</button>
+                </div>
+
+                <div id="payload-slots" class="payload-list">
+                    <!-- Populated by JS -->
+                </div>
+
+                <div class="stats-panel">
+                    <div class="stat-row">
+                        <span class="label">TOTAL REWARD:</span>
+                        <span class="value" id="total-reward">0 CREDITS</span>
+                    </div>
+                    <div class="stat-row">
+                        <span class="label">EST. RISK:</span>
+                        <span class="value" id="risk-level">LOW</span>
+                    </div>
+                </div>
+
+                <button id="lock-btn" class="cyber-btn full-width disabled" disabled>
+                    <span class="btn-content">_INITIATE_BREACH_</span>
+                </button>
+            </section>
+        </div>
+    </main>
+
+    <!-- LOCKED OVERLAY (Hidden by default) -->
+    <div id="transition-overlay" class="hidden">
+        <div class="center-msg">
+            <h2 class="blink">PAYLOAD ACCEPTED</h2>
+            <p>> INJECTING VIRUS...</p>
+            <div class="loader-bar">
+                <div class="fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="phase2.js"></script>
+</body>
+
+</html>

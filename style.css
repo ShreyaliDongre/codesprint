@@ -1,0 +1,343 @@
+/* GLOBAL RESET */
+:root {
+    --primary: #ff3333;
+    --secondary: #ff0000;
+    --bg: #050505;
+    --text: #e0e0e0;
+    --glass: rgba(20, 5, 5, 0.7);
+    --border: rgba(255, 50, 50, 0.3);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: hidden;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: 'Orbitron', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--primary);
+    text-shadow: 0 0 5px var(--border);
+}
+
+/* BACKGROUND EFFECTS */
+#matrix-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    opacity: 0.3;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, transparent 0%, #000 120%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.scanline {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom,
+            rgba(255, 255, 255, 0),
+            rgba(255, 255, 255, 0) 50%,
+            rgba(0, 0, 0, 0.2) 50%,
+            rgba(0, 0, 0, 0.2));
+    background-size: 100% 4px;
+    pointer-events: none;
+    z-index: 2;
+    animation: scrollScanline 10s linear infinite;
+}
+
+.vignette {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    box-shadow: inset 0 0 150px #000;
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* LAYOUT */
+.container {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    max-width: 900px;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.center-content {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    text-align: center;
+}
+
+/* TYPOGRAPHY & EFFECTS */
+.blinking {
+    animation: blink 1s infinite;
+}
+
+.active-text {
+    color: #00ff00;
+    text-shadow: 0 0 5px #00ff00;
+}
+
+.danger-text {
+    color: red;
+}
+
+.terminal-text p {
+    color: #fff;
+    font-size: 1.1rem;
+    margin: 0.5rem 0;
+    opacity: 0;
+    animation: slideUpFade 0.5s forwards;
+}
+
+.terminal-text p:nth-child(1) {
+    animation-delay: 0.2s;
+}
+
+.terminal-text p:nth-child(2) {
+    animation-delay: 0.8s;
+}
+
+.terminal-text p:nth-child(3) {
+    animation-delay: 1.4s;
+}
+
+/* COMPONENTS */
+.cyber-btn {
+    position: relative;
+    background: transparent;
+    border: 1px solid var(--primary);
+    color: var(--primary);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.2rem;
+    padding: 15px 40px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: 0.3s;
+    margin-top: 2rem;
+    letter-spacing: 2px;
+}
+
+.cyber-btn:hover:not(.disabled) {
+    background: var(--primary);
+    color: #000;
+    box-shadow: 0 0 20px var(--primary);
+}
+
+.cyber-btn.disabled {
+    border-color: #555;
+    color: #555;
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.content-card {
+    background: var(--glass);
+    border: 1px solid var(--border);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-left: 4px solid var(--primary);
+    transition: transform 0.2s;
+}
+
+.content-card:hover {
+    transform: translateX(10px);
+    box-shadow: -5px 0 15px rgba(255, 0, 0, 0.1);
+}
+
+.warning-border {
+    border-color: red;
+    box-shadow: inset 0 0 20px rgba(255, 0, 0, 0.1);
+}
+
+.penalty-alert {
+    color: red;
+    font-weight: bold;
+    border: 1px dashed red;
+    padding: 8px;
+    margin-top: 10px;
+    display: inline-block;
+    background: rgba(50, 0, 0, 0.5);
+}
+
+/* CHECKBOXES */
+.cyber-checkbox {
+    display: flex;
+    align-items: center;
+    margin: 15px 0;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cyber-checkbox:hover {
+    color: #fff;
+}
+
+.cyber-checkbox input {
+    display: none;
+}
+
+.cyber-checkbox .box {
+    width: 20px;
+    height: 20px;
+    border: 1px solid var(--primary);
+    margin-right: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.cyber-checkbox input:checked+.box {
+    background: var(--primary);
+    box-shadow: 0 0 10px var(--primary);
+}
+
+.cyber-checkbox input:checked+.box::after {
+    content: '✓';
+    color: black;
+    font-weight: bold;
+}
+
+/* LOCK SCREEN ANIMATION */
+.lock-container {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 2rem;
+}
+
+.lock-ring {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 2px dashed var(--primary);
+    border-radius: 50%;
+    animation: rotate 4s linear infinite;
+}
+
+.lock-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 3rem;
+}
+
+.status-log {
+    text-align: left;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 1rem;
+    border: 1px solid #333;
+    font-family: 'Share Tech Mono';
+    margin: 1rem 0;
+}
+
+/* UTILS */
+.hidden {
+    display: none !important;
+}
+
+.scroll-area {
+    height: 70vh;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #111;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary);
+}
+
+/* ANIMATIONS */
+@keyframes scrollScanline {
+    0% {
+        background-position: 0 0;
+    }
+
+    100% {
+        background-position: 0 100%;
+    }
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.3;
+    }
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes slideUpFade {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
