@@ -69,7 +69,13 @@
             <!-- RIGHT: EDITOR & TERMINAL -->
             <div class="pane right-pane">
                 <div class="editor-bar">
-                    <span class="lang-select">LANGUAGE: PYTHON 3.9</span>
+                    <select class="lang-select" id="lang-select"
+                        style="background: transparent; color: #00ff9d; border: 1px solid #00ff9d; font-family: 'Share Tech Mono', monospace; padding: 2px 5px;">
+                        <option value="python">LANGUAGE: PYTHON 3.9</option>
+                        <option value="cpp">LANGUAGE: C++ 20</option>
+                        <option value="java">LANGUAGE: JAVA 17</option>
+                        <option value="javascript">LANGUAGE: NODE.JS</option>
+                    </select>
                     <button class="action-btn" id="run-btn">[ RUN_TESTS ]</button>
                     <button class="action-btn primary-btn" id="submit-btn">[ EXECUTE_PAYLOAD ]</button>
                 </div>
